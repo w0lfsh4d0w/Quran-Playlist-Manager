@@ -1,0 +1,14 @@
+*.exe
+*.obj
+*.o
+*.out
+*.pdb
+*.ilk
+*.suo
+*.sdf
+*.opensdf
+.vs/
+Debug/
+Release/
+x64/
+x86/
